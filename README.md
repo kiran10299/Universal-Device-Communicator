@@ -3,6 +3,8 @@
 <p align="left">
   <a href="https://github.com/kiran10299/Universal-Device-Communicator/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/kiran10299/Universal-Device-Communicator/ci.yml?branch=master&style=for-the-badge&logo=github-actions&logoColor=white&label=CI%20Pipeline" alt="CI Pipeline" /></a>
   <a href="https://kiran10299.github.io/omnicomm.html"><img src="https://img.shields.io/badge/Live%20Web%20App-OmniComm%20Studio-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Web Workbench" /></a>
+  <a href="https://kiran10299.github.io/labs.html"><img src="https://img.shields.io/badge/Interactive%20Suite-14%20Browser%20Labs-818cf8?style=for-the-badge" alt="14 Browser Labs" /></a>
+  <a href="https://kiran10299.github.io/resume.html"><img src="https://img.shields.io/badge/Portfolio%20%26%20Resume-Kiran%20Shivakumar-10b981?style=for-the-badge" alt="Resume" /></a>
   <a href="https://python.org"><img src="https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.9+" /></a>
   <a href="https://pytest.org"><img src="https://img.shields.io/badge/Tests-5%2F5%20Passing-10b981?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest Passing" /></a>
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge" alt="MIT License" /></a>
@@ -11,7 +13,39 @@
 **OmniComm Studio** (`Universal-Device-Communicator`) is an open-source **"Postman for Hardware, Industrial Fieldbuses & Machine Vision Cameras"**. Instead of switching between 7 different utilities (NI MAX, PuTTY, Modbus Poll, PacketSender, PCAN-View, AMCap), engineers can connect, **Read**, **Write**, **Query**, and inspect raw hex/ASCII frames across every major instrument and industrial protocol in one unified interface.
 
 👉 **Try the Live Browser Workbench (Supports WebSerial, WebRTC USB Cameras & Virtual Simulator):**  
-**[https://kiran10299.github.io/omnicomm.html](https://kiran10299.github.io/omnicomm.html)**
+**[kiran10299.github.io/omnicomm.html](https://kiran10299.github.io/omnicomm.html)** · **[14-Lab Hub](https://kiran10299.github.io/labs.html)** · **[Executive Portfolio](https://kiran10299.github.io/)**
+
+---
+
+## 🏛️ System Architecture
+
+```mermaid
+flowchart LR
+    UI["Browser Workbench (WebSerial / WebRTC) or CLI"] --> CORE["OmniComm Packet Core (omnicomm/core.py)"]
+    CORE --> CRC["CRC-16/MODBUS & MBAP Frame Builders"]
+    CORE --> TR["Transport Router (omnicomm/transports.py)"]
+    TR --> SER["Serial RS-232 / RS-485 & SLCAN CAN"]
+    TR --> NET["SCPI TCP / Modbus TCP / UDP / Telnet"]
+    TR --> CAM["USB DirectShow / TCP Camera Frames"]
+```
+
+---
+
+## 📂 Project Structure
+
+```
+Universal-Device-Communicator/
+├── omnicomm/
+│   ├── __init__.py
+│   ├── core.py          # Protocol framers, Modbus CRC-16, SCPI & MBAP helpers
+│   └── transports.py    # Unified transport drivers (Serial, TCP, UDP, Cam, Sim)
+├── web/
+│   └── index.html       # Local HTTP bridge workbench UI
+├── tests/
+│   └── test_protocols.py
+├── omnicomm_cli.py      # --demo automated verifier & --serve HTTP bridge
+└── requirements.txt
+```
 
 ---
 
@@ -74,5 +108,9 @@ pytest -v tests/
 
 ---
 
-## 📄 License
-MIT License — Created by **[Kiran Shivakumar](https://kiran10299.github.io)**.
+## 👨‍💻 Author & License
+
+**Kiran Shivakumar** — *Application Engineer | LabVIEW, Test & Measurement & Robotics*  
+🌐 **[Portfolio Website](https://kiran10299.github.io)** · 🧪 **[14 Interactive Labs](https://kiran10299.github.io/labs.html)** · 📄 **[2-Page Resume](https://kiran10299.github.io/resume.html)** · 💼 **[LinkedIn](https://www.linkedin.com/in/kiranshivakumar)** · 🐙 **[@kiran10299](https://github.com/kiran10299)**
+
+MIT License.
