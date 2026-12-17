@@ -13,7 +13,7 @@
 **OmniComm Studio** (`Universal-Device-Communicator`) is an open-source **"Postman for Hardware, Industrial Fieldbuses & Machine Vision Cameras"**. Instead of switching between 7 different utilities (NI MAX, PuTTY, Modbus Poll, PacketSender, PCAN-View, AMCap), engineers can connect, **Read**, **Write**, **Query**, and inspect raw hex/ASCII frames across every major instrument and industrial protocol in one unified interface.
 
 👉 **Try the Live Browser Workbench (Supports WebSerial, WebRTC USB Cameras & Virtual Simulator):**  
-**[kiran10299.github.io/omnicomm.html](https://kiran10299.github.io/omnicomm.html)** · **[14-Lab Hub](https://kiran10299.github.io/labs.html)** · **[Executive Portfolio](https://kiran10299.github.io/)**
+**[kiran10299.github.io/omnicomm.html](https://kiran10299.github.io/omnicomm.html)** · **[3-Bay Virtual HIL Rack](https://kiran10299.github.io/hil-rack.html)** · **[HAL Case Study](https://kiran10299.github.io/blog-hal-mixed-vendor-ate.html)** · **[JD Proof Matcher](https://kiran10299.github.io/?fit=1)**
 
 ---
 
@@ -22,6 +22,7 @@
 ```mermaid
 flowchart LR
     UI["Browser Workbench (WebSerial / WebRTC) or CLI"] --> CORE["OmniComm Packet Core (omnicomm/core.py)"]
+    UI <-->|"BroadcastChannel SCPI"| HIL["Split-Screen 3-Bay HIL Rack (hil-rack.html)"]
     CORE --> CRC["CRC-16/MODBUS & MBAP Frame Builders"]
     CORE --> TR["Transport Router (omnicomm/transports.py)"]
     TR --> SER["Serial RS-232 / RS-485 & SLCAN CAN"]
