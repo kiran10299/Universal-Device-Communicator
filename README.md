@@ -13,7 +13,7 @@
 **OmniComm Studio** (`Universal-Device-Communicator`) is an open-source **"Postman for Hardware, Industrial Fieldbuses & Machine Vision Cameras"**. Instead of switching between 7 different utilities (NI MAX, PuTTY, Modbus Poll, PacketSender, PCAN-View, AMCap), engineers can connect, **Read**, **Write**, **Query**, and inspect raw hex/ASCII frames across every major instrument and industrial protocol in one unified interface.
 
 👉 **Try the Live Browser Workbench (Supports WebSerial, WebRTC USB Cameras & Virtual Simulator):**  
-**[kiran10299.github.io/omnicomm.html](https://kiran10299.github.io/omnicomm.html)** · **[3-Bay Virtual HIL Rack](https://kiran10299.github.io/hil-rack.html)** · **[HAL Case Study](https://kiran10299.github.io/blog-hal-mixed-vendor-ate.html)** · **[JD Proof Matcher](https://kiran10299.github.io/?fit=1)**
+**[kiran10299.github.io/omnicomm.html](https://kiran10299.github.io/omnicomm.html)** · **[3-Bay HIL Rack (WebSerial + Live Mirror)](https://kiran10299.github.io/hil-rack.html) · [3D HIL & WebSerial Teardown](https://kiran10299.github.io/blog-3d-hil-ate-voice-bus.html)** · **[HAL Case Study](https://kiran10299.github.io/blog-hal-mixed-vendor-ate.html)** · **[JD Match & Defense Studio](https://kiran10299.github.io/#recruiterStudio)**
 
 ---
 
